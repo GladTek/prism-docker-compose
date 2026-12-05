@@ -15,7 +15,7 @@ services:
     entrypoint: ["/bin/sh", "/source/render-provisioning.sh"]
 
   jahia:
-    image: ${JAHIA_IMAGE:-achaabni/jahia-prism:0.2.0}
+    image: ${JAHIA_IMAGE:-achaabni/jahia-prism:latest}
     hostname: jahia
     depends_on:
       postgres:

@@ -38,7 +38,7 @@ Every variable has a default in `docker-compose.yml`; `env.example` lists them a
 | `SUPER_USER_PASSWORD` | `root1234` | Jahia root password |
 | `MCP_ENABLED` | `false` | Install the MCP module and create an API token |
 | `MCP_API_TOKEN` | — | Token value used when MCP is enabled |
-| `JAHIA_IMAGE` | `achaabni/jahia-prism:0.2.0` | Jahia image |
+| `JAHIA_IMAGE` | `achaabni/jahia-prism:latest` | Jahia image |
 | `JAHIA_HOST` | `prism.localhost` | Jahia hostname |
 | `DB_PASS` | `dbpassword` | Postgres password |
 
